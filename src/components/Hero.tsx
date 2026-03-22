@@ -18,12 +18,12 @@ export function Hero() {
       <div className="hero__content">
         <p className="hero__eyebrow">Bend, Redmond & Central Oregon</p>
         <h1 id="hero-heading" className="hero__title">
-          Refined care for the place you call home
+          Refined care for your space.
         </h1>
         <p className="hero__lead">
-          Premium residential cleaning with quiet precision—thoughtfully
-          maintained spaces for discerning homeowners across Bend, Redmond,
-          and Central Oregon.
+          Premium cleaning with quiet precision - thoughtfully maintained
+          spaces for discerning clients across Bend, Redmond, and Central
+          Oregon.
         </p>
 
         <div className="hero__actions">
@@ -40,7 +40,7 @@ export function Hero() {
         </div>
 
         <p className="hero__trust">
-          Locally trusted · Fully insured · Detail-led service
+          Locally trusted · Detail-led service
         </p>
       </div>
     </section>

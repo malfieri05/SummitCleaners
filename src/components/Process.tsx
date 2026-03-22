@@ -8,7 +8,7 @@ const steps = [
 
 export function Process() {
   return (
-    <Section id="process" muted>
+    <Section id="process">
       <div className="section-heading">
         <p className="section-heading__label">Process</p>
         <h2 className="section-heading__title">A straightforward path</h2>

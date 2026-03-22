@@ -3,20 +3,16 @@ import { ServiceCard } from "./ui/ServiceCard";
 
 const items = [
   {
-    title: "Home Clean",
-    copy: "A thorough, room-by-room refresh tailored to your home—surfaces, finishes, and flow considered with care.",
+    title: "Standard",
+    copy: "Consistent, thorough care for everyday upkeep—surfaces, finishes, and flow attended to with calm precision.",
+  },
+  {
+    title: "Deep Clean",
+    copy: "An elevated pass for areas that benefit from extra attention: detail-led work for a noticeably refreshed space.",
   },
   {
     title: "Move In / Move Out",
-    copy: "Turnkey preparation for life’s transitions: meticulous attention where it matters most for handover or arrival.",
-  },
-  {
-    title: "One-Time",
-    copy: "A single, elevated visit for seasonal resets, events, or when you want the space to feel unmistakably renewed.",
-  },
-  {
-    title: "Recurring",
-    copy: "Consistent cadence and a steady standard—your home maintained to the same quiet benchmark, visit after visit.",
+    copy: "Turnkey preparation for transitions—meticulous attention where it matters most for handover, arrival, or closing.",
   },
 ] as const;
 
@@ -27,8 +23,8 @@ export function Services() {
         <p className="section-heading__label">Services</p>
         <h2 className="section-heading__title">Composed for the way you live</h2>
         <p className="section-heading__desc">
-          Select the rhythm that fits—each engagement is delivered with the
-          same measured quality and respect for your space.
+          Choose the level of care your space needs—each visit is delivered
+          with the same measured quality and respect for your space.
         </p>
       </div>
 

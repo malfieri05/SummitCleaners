@@ -40,7 +40,13 @@ export function Header() {
     >
       <div className="site-header__bar">
         <a className="site-header__brand" href="#top">
-          Summit Cleaners
+          <img
+            className="site-header__brand-mark"
+            src="/mountainlogo.png"
+            alt=""
+            decoding="async"
+          />
+          <span className="site-header__brand-text">Summit Cleaners</span>
         </a>
 
         <nav className="site-header__nav" aria-label="Primary">
